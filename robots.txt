@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cartpop.shop/sitemap.xml
+Sitemap: https://cartpop.vercel.app/sitemap.xml
